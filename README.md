@@ -64,6 +64,7 @@ Host azimuth-slurm
     HostName slurm.cam.uksrc.org
     User <username>
     IdentityFile ~/.ssh/id_ecdsa
+    IdentitiesOnly yes
 Match host azimuth-slurm exec "/Path/to/opkssh-run.sh %h"
 ```
 
